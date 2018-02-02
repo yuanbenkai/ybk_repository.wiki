@@ -25,14 +25,14 @@
 3. mysql权限管理
    * 创建用户
      * CREATE USER 'username'@'host' IDENTIFIED BY 'password';
-       * 说明: username 你将创建的用户名
-       * host 指定该用户在哪个主机上可以登录，本地是localhost，任意远程主机登录用%
-       * password 该用户的登录密码，密码可以为空
+       * 说明: username 你将创建的用户名。
+       * host 指定该用户在哪个主机上可以登录，本地是localhost，任意远程主机登录用%。
+       * password 该用户的登录密码，密码可以为空。
    * 授权
      * GRANT privileges ON databasename.tablename TO 'username'@'host';
-       * 说明: privileges 用户的操作权限，如SELECT，INSERT，UPDATE等，如果要授予所的权限则使用ALL
-       * databasename 数据库名
-       * tablename 表名，如果要授予该用户对所有数据库和表的相应操作权限则可用*表示，如'*.*'
+       * 说明: privileges 用户的操作权限，如SELECT，INSERT，UPDATE等，如果要授予所的权限则使用ALL。
+       * databasename 数据库名。
+       * tablename 表名，如果要授予该用户对所有数据库和表的相应操作权限则可用*表示。
    * 设置与更改用户密码
      * SET PASSWORD FOR 'username'@'host' = PASSWORD('newpassword');
      * 如果是当前用登录户：

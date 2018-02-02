@@ -32,7 +32,7 @@
      * GRANT privileges ON databasename.tablename TO 'username'@'host';
        * 说明: privileges 用户的操作权限，如SELECT，INSERT，UPDATE等，如果要授予所的权限则使用ALL
        * databasename 数据库名
-       * tablename 表名，如果要授予该用户对所有数据库和表的相应操作权限则可用*表示，如*.*
+       * tablename 表名，如果要授予该用户对所有数据库和表的相应操作权限则可用*表示，如'*.*'
    * 设置与更改用户密码
      * SET PASSWORD FOR 'username'@'host' = PASSWORD('newpassword');
      * 如果是当前用登录户：

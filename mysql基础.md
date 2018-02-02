@@ -20,6 +20,9 @@
      * systemctl restart mariadb #重启mariaDB
      * systemctl enable mariadb  #设置开机启动
 2. 验证mysql安装
+   * mysql登录
+     * mysql -uroot -p           #mysql初始没有密码
+3. 
   
 
 
